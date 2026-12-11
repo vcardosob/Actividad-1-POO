@@ -1,0 +1,5 @@
+Programación Orientada a Objetos 2026-2S
+Ejercicio 6.8. Lectura de archivos
+Este es el contenido del archivo prueba.txt.
+Cada línea se lee con readline() hasta llegar al final del archivo.
+Valentina Cardoso Bran
